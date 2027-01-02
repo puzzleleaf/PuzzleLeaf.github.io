@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "blog", "runtimeExecutable": "cargo", "runtimeArgs": ["run", "-p", "site", "--", "serve"], "port": 4321 }
+  ]
+}

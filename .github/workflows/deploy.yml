@@ -19,14 +19,10 @@ jobs:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
+      # 엔진은 비공개라 받지 않아요. 첫 화면 장면은 static/scene.wasm으로 이미 들어 있어요.
       - uses: actions/checkout@v7.0.1
-      - uses: actions/setup-node@v7.1.0
-        with:
-          node-version: 24
-          cache: npm
-      - run: npm ci
-      - run: npm run check
-      - run: npm run build
+      - run: cargo test --locked -p site
+      - run: cargo run --locked -p site -- build
       - uses: actions/upload-pages-artifact@v5.0.0
         with:
           path: dist

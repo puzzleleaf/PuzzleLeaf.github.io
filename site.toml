@@ -1,0 +1,23 @@
+title = "puzzleleaf"
+author = "puzzleleaf"
+url = "https://blog.puzzleleaf.dev"
+github = "https://github.com/puzzleleaf"
+
+# 방문자 수: GoatCounter에서 만든 코드(주소가 mycode.goatcounter.com이면 "mycode")를 적으면 켜져요.
+# 쿠키를 쓰지 않아요. 비워 두면 통계 코드가 아예 들어가지 않아요.
+goatcounter = ""
+
+[ko]
+tagline = "만들면서 배운 것을 한 조각씩 적어 둡니다."
+description = "puzzleleaf의 개발 블로그. 게임, 앱, 도구를 만들면서 배운 것을 기록합니다."
+
+[en]
+tagline = "What I learn by making things, one piece at a time."
+description = "puzzleleaf's dev blog: notes from making games, apps and tools."
+
+# 댓글: GitHub Discussions를 쓰는 giscus. 아래 값은 공개 식별자이고 비밀 키가 아니에요.
+[comments]
+repo = "puzzleleaf/PuzzleLeaf.github.io"
+repo_id = "MDEwOlJlcG9zaXRvcnkxMDA2ODUzNzM="
+category = "Announcements"
+category_id = "DIC_kwDOBgBWPc4DIw16"
